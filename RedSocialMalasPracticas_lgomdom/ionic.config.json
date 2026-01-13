@@ -1,0 +1,7 @@
+{
+  "name": "RedSocialMalasPracticas_lgomdom",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}

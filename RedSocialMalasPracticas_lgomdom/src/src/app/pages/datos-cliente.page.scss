@@ -1,0 +1,14 @@
+.no-data {
+  text-align: center;
+  padding: 2rem;
+  color: var(--ion-color-medium);
+  
+  p {
+    margin: 0.5rem 0;
+  }
+}
+
+ion-item {
+  --padding-start: 0;
+  margin-bottom: 0.5rem;
+}
